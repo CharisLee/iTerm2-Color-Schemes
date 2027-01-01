@@ -6,7 +6,9 @@ The screenshots are categorized.
 - [Dark Themes](#darkthemes)
 - [Light Themes](#lightthemes)
 
-### Dark Themes<a name="darkthemes"><a/>
+### Dark Themes<a name="darkthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### 0x96f Darker
 
@@ -3880,7 +3882,9 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/-us-space-force.png)
 
-### Light Themes<a name="lightthemes"><a/>
+### Light Themes<a name="lightthemes"></a>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### 3024 Day
 
