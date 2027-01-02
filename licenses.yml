@@ -391,10 +391,22 @@ Blazer:
   license: unknown
   source: https://github.com/mbadolato/iTerm2-Color-Schemes/commit/fc5617e2a2e4493d61be0b8d34fc6466798d641f
   note: No Credits entry
+Blood Black:
+  license: MIT
+  source: https://github.com/orls0xF/blood-theme
+Blood Dark:
+  license: MIT
+  source: https://github.com/orls0xF/blood-theme
+Blood Light:
+  license: MIT
+  source: https://github.com/orls0xF/blood-theme
 Blood Moon:
   license: unknown
   source: ''
   note: 'Not covered by the research in #638.'
+Blood Soft:
+  license: MIT
+  source: https://github.com/orls0xF/blood-theme
 Blue Berry Pie:
   license: unknown
   source: https://github.com/mbadolato/iTerm2-Color-Schemes/pull/223
@@ -1280,6 +1292,12 @@ Flexoki Light:
 Floraverse:
   license: unknown
   source: https://github.com/mbadolato/iTerm2-Color-Schemes/commit/6db865cd2ec57d4bf43dee9cfa9331a908b47eea
+Flynt Dark:
+  license: MIT
+  source: https://github.com/flynt-theme/flynt-iterm2
+Flynt Light:
+  license: MIT
+  source: https://github.com/flynt-theme/flynt-iterm2
 Forest Blue:
   license: unknown
   source: https://github.com/olkinn/forest-blue-iTerm
@@ -4061,6 +4079,24 @@ Terminal Green 1999:
   license: unknown
   source: ''
   note: 'Not covered by the research in #638.'
+TerminalStyles Christmas:
+  license: MIT
+  source: https://github.com/fcreme/TerminalStyles/blob/main/LICENSE
+TerminalStyles Golden Forest:
+  license: MIT
+  source: https://github.com/fcreme/TerminalStyles/blob/main/LICENSE
+TerminalStyles Octopus:
+  license: MIT
+  source: https://github.com/fcreme/TerminalStyles/blob/main/LICENSE
+TerminalStyles Phosphor:
+  license: MIT
+  source: https://github.com/fcreme/TerminalStyles/blob/main/LICENSE
+TerminalStyles Skyline:
+  license: MIT
+  source: https://github.com/fcreme/TerminalStyles/blob/main/LICENSE
+TerminalStyles Sober:
+  license: MIT
+  source: https://github.com/fcreme/TerminalStyles/blob/main/LICENSE
 Termius Dark:
   license: unknown
   source: https://termius.com

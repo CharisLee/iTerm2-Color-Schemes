@@ -362,9 +362,21 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/blazer.png)
 
+### Blood Black
+
+![Screenshot](/screenshots/blood-black.png)
+
+### Blood Dark
+
+![Screenshot](/screenshots/blood-dark.png)
+
 ### Blood Moon
 
 ![Screenshot](/screenshots/blood-moon.png)
+
+### Blood Soft
+
+![Screenshot](/screenshots/blood-soft.png)
 
 ### Blue Berry Pie
 
@@ -1157,6 +1169,10 @@ The screenshots are categorized.
 ### Floraverse
 
 ![Screenshot](/screenshots/floraverse.png)
+
+### Flynt Dark
+
+![Screenshot](/screenshots/flynt-dark.png)
 
 ### Forest Blue
 
@@ -3446,6 +3462,30 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/terminal-green-1999.png)
 
+### TerminalStyles Christmas
+
+![Screenshot](/screenshots/terminalstyles-christmas.png)
+
+### TerminalStyles Golden Forest
+
+![Screenshot](/screenshots/terminalstyles-golden-forest.png)
+
+### TerminalStyles Octopus
+
+![Screenshot](/screenshots/terminalstyles-octopus.png)
+
+### TerminalStyles Phosphor
+
+![Screenshot](/screenshots/terminalstyles-phosphor.png)
+
+### TerminalStyles Skyline
+
+![Screenshot](/screenshots/terminalstyles-skyline.png)
+
+### TerminalStyles Sober
+
+![Screenshot](/screenshots/terminalstyles-sober.png)
+
 ### Termius Dark
 
 ![Screenshot](/screenshots/termius-dark.png)
@@ -3982,6 +4022,10 @@ The screenshots are categorized.
 
 ![Screenshot](/screenshots/bingo.png)
 
+### Blood Light
+
+![Screenshot](/screenshots/blood-light.png)
+
 ### Blue on Blue Hour
 
 ![Screenshot](/screenshots/blue-on-blue-hour.png)
@@ -4229,6 +4273,10 @@ The screenshots are categorized.
 ### Flexoki Light
 
 ![Screenshot](/screenshots/flexoki-light.png)
+
+### Flynt Light
+
+![Screenshot](/screenshots/flynt-light.png)
 
 ### Fresh Page Pending
 
